@@ -13,7 +13,7 @@ class WeatherService
         private string $baseUrl,
     ) {}
 
-    public function getWeatherByCity(string $city): array|null
+    public function getWeatherByCity(string $city): ?array
     {
         try {
             $response = $this->httpClient->request('GET', $this->baseUrl . '/weather', [
